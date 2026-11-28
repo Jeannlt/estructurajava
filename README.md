@@ -1,8 +1,6 @@
 # Tarea Individual - Traducción a Java (Estructuras de Control)
 
 - **Estudiante:** Jean Lucas Tituana Calderon
-- **Usuario de GitHub:** Jeannlt
-- **Repositorio:** https://github.com/Jeannlt/estructurajava
 - **Fecha de entrega:** 28/11/2026
 
 ## Lista de archivos
